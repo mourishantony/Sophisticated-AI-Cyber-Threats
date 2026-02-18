@@ -177,7 +177,7 @@ class AIDetector:
 # Example API Integration Templates
 # Uncomment and modify when you have API keys
 
-"""
+
 # OpenAI GPT Detection Example
 def detect_with_openai(text):
     headers = {
@@ -215,4 +215,4 @@ def detect_with_huggingface(text):
     
     response = requests.post(API_URL, headers=headers, json={"inputs": text})
     return response.json()
-"""
+

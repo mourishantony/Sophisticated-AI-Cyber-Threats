@@ -153,5 +153,9 @@ def history():
 from routes import init_routes
 init_routes(app, db, Analysis)
 
+# Import and initialize chatbot routes
+from chatbot import init_chatbot_routes
+init_chatbot_routes(app, db, Analysis)
+
 if __name__ == '__main__':
     app.run(debug=True, host='0.0.0.0', port=5000)
